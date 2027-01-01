@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kiril-at-elisava.netlify.app/sitemap.xml
